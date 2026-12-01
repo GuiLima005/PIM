@@ -1,0 +1,12 @@
+
+# Arquivos gerados pelo .NET
+**/bin/
+**/obj/
+
+# Executáveis
+*.exe
+*.dll
+*.pdb
+
+# Arquivos temporários
+*.cache
