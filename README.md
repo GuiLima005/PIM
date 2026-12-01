@@ -1,11 +1,6 @@
 # PIM – Sistema OdontoCompany
 
-# PIM – Sistema OdontoCompany
-
-<p align="center">
-  <img src="./img/print_sistema.png" width="48%" height="300px" />
-  <img src="./img/print_paciente.png" width="48%" height="300px" />
-</p>
+![](./img/print_sistema.png) 
 ---
 
 ## Sobre
@@ -34,6 +29,11 @@ O objetivo deste projeto é desenvolver uma solução computacional para auxilia
 - Cadastro, listagem, atualização e exclusão de agendamentos.
 - Confirmação e cancelamento de consultas.
 - Cadastro, listagem, atualização e exclusão do histórico de atendimentos.
+  
+---
+
+![](./img/print_agendamento.png) 
+
 
 ---
 
