@@ -1,7 +1,11 @@
 # PIM – Sistema OdontoCompany
 
-![](./img/print_sistema.png) || ![](./img/print_paciente.png)|
+# PIM – Sistema OdontoCompany
 
+<p align="center">
+  <img src="./img/print_sistema.png" width="48%" height="300px" />
+  <img src="./img/print_paciente.png" width="48%" height="300px" />
+</p>
 ---
 
 ## Sobre
