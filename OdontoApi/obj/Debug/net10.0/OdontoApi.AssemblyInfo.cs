@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OdontoApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7085816180a432148bcb7b36eccb645d30399a5a")]
 [assembly: System.Reflection.AssemblyProductAttribute("OdontoApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OdontoApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
