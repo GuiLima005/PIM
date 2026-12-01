@@ -32,7 +32,7 @@ O objetivo deste projeto é desenvolver uma solução computacional para auxilia
   
 ---
 
-![](./img/print_agendamento.png) 
+![](./img/print_paciente.png) 
 
 
 ---
