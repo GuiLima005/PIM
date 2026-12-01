@@ -29,6 +29,8 @@ O objetivo deste projeto é desenvolver uma solução computacional para auxilia
 - Cadastro, listagem, atualização e exclusão de agendamentos.
 - Confirmação e cancelamento de consultas.
 - Cadastro, listagem, atualização e exclusão do histórico de atendimentos.
+  
+---
 
 ![](./img/print_agendamento.png) 
 
