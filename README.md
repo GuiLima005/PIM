@@ -23,12 +23,12 @@ O objetivo deste projeto é desenvolver uma solução computacional para auxilia
 
 ## Funcionalidades
 
-- Cadastro, listagem, atualização e exclusão de pacientes.
-- Cadastro, listagem, atualização e exclusão de profissionais.
-- Cadastro, listagem, atualização e exclusão de procedimentos.
-- Cadastro, listagem, atualização e exclusão de agendamentos.
+- Listagem, cadastro, atualização e exclusão de pacientes.
+- Listagem, cadastro, atualização e exclusão de profissionais.
+- Listagem, cadastro, atualização e exclusão de procedimentos.
+- Listagem, cadastro, atualização e exclusão de agendamentos.
 - Confirmação e cancelamento de consultas.
-- Cadastro, listagem, atualização e exclusão do histórico de atendimentos.
+- Listagem, cadastro, atualização e exclusão do histórico de atendimentos.
   
 ---
 
