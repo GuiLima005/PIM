@@ -57,7 +57,7 @@ O projeto utiliza uma arquitetura integrada em três partes:
 ## Autores
 
 - [Guilherme Lima](https://github.com/GuiLima005)
-- Vithor Eduardo
+- [Vithor Eduardo](https://github.com/vithorsilva415)
 - Raphael Marcone
 - Abner Santos
 - Kevin Matos
