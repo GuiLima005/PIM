@@ -47,6 +47,13 @@ O projeto utiliza uma arquitetura integrada em três partes:
 
 ---
 
+## Etapas para iniciar o sistema
+
+- ./sistema.exe comando para iniciar no terminal (iniciar na pasta odonto)
+- dotnet run –urls http://localhost:5000 comando para iniciar a API (iniciar na pasta OdontoApi)
+
+---
+
 ## Autores
 
 - [Guilherme Lima](https://github.com/GuiLima005)
